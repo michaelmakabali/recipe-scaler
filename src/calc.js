@@ -1,5 +1,6 @@
 export const BASE_SERVINGS = 4;
 
+
 export function scaleAmount(amount, servings) {
   if (typeof amount !== "number" || Number.isNaN(amount)) {
     throw new Error("scaleAmount: amount must be a number");
