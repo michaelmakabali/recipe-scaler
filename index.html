@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Recipe Scaler</title>
+    <style>
+      body { font-family: sans-serif; max-width: 42rem; margin: 2rem auto; line-height: 1.6; }
+      label { display: block; margin: 1rem 0 0.25rem; font-weight: bold; }
+      input { padding: 0.4rem; width: 6rem; }
+      #output { margin-top: 1.5rem; padding: 1rem; background: #f4f4f4; border-radius: 6px; }
+      .err { color: #b00020; font-weight: bold; }
+    </style>
+  </head>
+  <body>
+
+    <!-- <script type="module" src="./src/main.js"></script> -->
+
+    <h1>Recipe Scaler</h1>
+    <p>Original recipe serves <strong>4</strong>.</p>
+
+    <label for="servings">Scale to how many servings?</label>
+    <input id="servings" type="number" value="4" min="1" />
+    <button id="scaleBtn">Scale it</button>
+
+    <div id="output"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
