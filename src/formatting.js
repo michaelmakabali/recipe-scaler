@@ -1,7 +1,7 @@
 import { scaleAmount } from "./calc.js";
 
 export function formatAmount(n) {
-  return Number.isInteger(n) ? String(n) : n.toFixed(2);
+  return Number.isInteger(n) ? String(n) : n.toFixed(1);
 }
 
 export function formatLine(ingredient, servings) {
