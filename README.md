@@ -24,3 +24,5 @@ Then open http://localhost:3000
 
 - `npm run lint` — check for likely bugs
 - `npm run format` — reformat all files with Prettier
+
+## Additional Line
